@@ -1,0 +1,7 @@
+1. A Schema is a structure or blueprint that defines what fields a document should contain, the data type of each field and validations and rules for the data. A Schema in Express/Mongoose is a blueprint that defines the structure, data types, and rules of documents stored in a MongoDB collection. The model is then used to insert, update, delete and fetch the data from the database.
+
+2. A Model is a constructor created from a schema that provides methods to interact with a MongoDB collection. A Model in Express/Mongoose is an object created from a schema that is used to interact with a MongoDB collection. The model allows the user to create, update, read and delete the data from the database.
+
+3. The find() is a Mongoose method used to fetch all documents or matching documents from a MongoDB collection. In Express with MongoDB/Mongoose, find() is a method used to retrieve data from a database collection. The Find() returns all documents from the users collection.
+
+4. The Model methods are built-in Mongoose functions used to create, read, update, and delete documents in MongoDB collections. The model methods are create(), save(), find(), findOne(), findById(), updateOne(), updateMany(), findOneAndUpdate(), findByIdAndUpdate(), deleteOne(), deleteMany(), findOneAndDelete(), findByIdAndDelete(). 
